@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý tài sản</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📊 Quản lý tài sản</h1>
+
+    <div class="form">
+
+        <select id="year"></select>
+
+        <select id="month">
+            <option value="01">Tháng 1</option>
+            <option value="02">Tháng 2</option>
+            <option value="03">Tháng 3</option>
+            <option value="04">Tháng 4</option>
+            <option value="05">Tháng 5</option>
+            <option value="06">Tháng 6</option>
+            <option value="07">Tháng 7</option>
+            <option value="08">Tháng 8</option>
+            <option value="09">Tháng 9</option>
+            <option value="10">Tháng 10</option>
+            <option value="11">Tháng 11</option>
+            <option value="12">Tháng 12</option>
+        </select>
+
+        <input
+            type="number"
+            id="money"
+            placeholder="Tiền gửi (VNĐ)"
+        >
+
+        <input
+            type="number"
+            step="0.01"
+            id="gold"
+            placeholder="Vàng (chỉ)"
+        >
+
+        <button onclick="saveRecord()">
+            Lưu
+        </button>
+
+    </div>
+
+    <div class="summary">
+        <h3>Tổng tiền: <span id="totalMoney">0</span> VNĐ</h3>
+        <h3>Tổng vàng: <span id="totalGold">0</span> chỉ</h3>
+    </div>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Kỳ</th>
+            <th>Tiền</th>
+            <th>Vàng</th>
+            <th>Sửa</th>
+            <th>Xóa</th>
+        </tr>
+        </thead>
+
+        <tbody id="tableBody"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
